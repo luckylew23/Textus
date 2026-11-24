@@ -34,7 +34,7 @@ export function revealSelection(state: EditorState): {
 
 const noRevealKey = new PluginKey<boolean>("no-reveal");
 // Before every position, so no range is ever touched.
-const NOWHERE = { from: -2, to: -2 };
+export const NOWHERE = { from: -2, to: -2 };
 
 const untouchedKey = new PluginKey<boolean>("untouched");
 
