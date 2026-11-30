@@ -17,7 +17,14 @@ import { viewsWaitForScreen } from "./lazy/lazy-rules";
 import { registerDrawAll, stopDrawing } from "./lazy/draw-when-visible";
 import { appearanceIsDark } from "../engine/tokens/appearance";
 import { NOWHERE } from "./pointer-hold";
-import { diagramRenderer, mermaidTheme } from "./diagram-engine";
+import {
+  diagramColours,
+  diagramRenderer,
+  mermaidTheme,
+} from "./diagram-engine";
+import { drawingFor, keepDrawing, lastDrawing } from "./drawn-diagrams";
+import { keepFresh } from "../utils/keep-fresh";
+import { holdStillWhile } from "./lazy/still-point";
 import {
   collectMermaidBlocks,
   drawingKey,
